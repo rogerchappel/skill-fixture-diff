@@ -10,6 +10,7 @@
     "test": "node --test",
     "check": "node --check bin/skill-fixture-diff.js && node --check src/index.js && node --check src/report.js",
     "smoke": "node bin/skill-fixture-diff.js --fixtures fixtures/pass --format markdown",
+    "smoke:packed": "node scripts/packed-smoke.js",
     "fixture:fail": "node bin/skill-fixture-diff.js --fixtures fixtures/fail --format json"
   },
   "keywords": [
